@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-geist);
+  --font-display: 'Bebas Neue', sans-serif;
+  --color-msi-red: #FF003D;
+  --color-msi-red-dark: #D60024;
+  --color-msi-cyan: #00D6FF;
+  --color-msi-blue: #0050FF;
+  --color-background: #050505;
+  --color-surface: #0A0A0C;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background: var(--color-background);
+  color: white;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+/* Smooth scrollbar hiding */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Premium selection color */
+::selection {
+  background: rgba(255, 0, 61, 0.25);
+  color: white;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: 0.02em;
+}
+
+/* Ambient glow utility */
+.glow-red {
+  box-shadow: 0 0 40px rgba(255, 0, 61, 0.25), 0 0 80px rgba(255, 0, 61, 0.1);
+}
+.glow-cyan {
+  box-shadow: 0 0 40px rgba(0, 214, 255, 0.2), 0 0 80px rgba(0, 214, 255, 0.08);
+}
+
+/* Gradient text utility */
+.text-gradient-brand {
+  background: linear-gradient(135deg, #FF003D 0%, #00D6FF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Animated scroll indicator */
+@keyframes scrollBounce {
+  0%, 100% { transform: translateY(0); opacity: 1; }
+  50% { transform: translateY(8px); opacity: 0.4; }
+}
+.scroll-bounce {
+  animation: scrollBounce 1.8s ease-in-out infinite;
+}
+
+/* Button gradient shimmer */
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
